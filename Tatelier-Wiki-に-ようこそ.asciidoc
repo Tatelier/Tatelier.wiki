@@ -11,8 +11,8 @@
 Prev: {
     Num: 5,
     Point: {
-        X: "{{ ScreenWidthHalf }} + 50 + 50 * {{ index }}", // X座標
-        Y: "{{ ScreenHeightHalf }} + 250 + 144 * {{ index }}", // Y座標
+        X: "{{ ScreenWidthHalf }} + 50 + 50 * {{ Index }}", // X座標
+        Y: "{{ ScreenHeightHalf }} + 250 + 144 * {{ Index }}", // Y座標
     }
 }
 ====
